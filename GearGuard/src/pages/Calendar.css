@@ -1,0 +1,56 @@
+/* Calendar Dark Theme Overrides */
+.dark-calendar {
+    color: var(--text-primary);
+    background-color: var(--bg-card);
+}
+
+.rbc-toolbar button {
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+}
+
+.rbc-toolbar button:hover,
+.rbc-toolbar button:active,
+.rbc-toolbar button.rbc-active {
+    background-color: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.rbc-off-range-bg {
+    background-color: var(--bg-hover) !important;
+    opacity: 0.3;
+}
+
+.rbc-header {
+    border-bottom: 1px solid var(--border) !important;
+    padding: 10px 0 !important;
+    font-weight: 600 !important;
+}
+
+.rbc-month-view,
+.rbc-time-view,
+.rbc-agenda-view {
+    border: 1px solid var(--border) !important;
+}
+
+.rbc-month-row+.rbc-month-row {
+    border-top: 1px solid var(--border) !important;
+}
+
+.rbc-day-bg+.rbc-day-bg {
+    border-left: 1px solid var(--border) !important;
+}
+
+.rbc-today {
+    background-color: rgba(99, 102, 241, 0.1) !important;
+    /* Primary light opacity */
+}
+
+.rbc-event {
+    border-radius: 4px;
+}
+
+.rbc-day-slot .rbc-time-slot {
+    border-top: 1px solid var(--border) !important;
+}
